@@ -64,6 +64,5 @@ document.getElementById('buscarCidade').addEventListener('submit', function (e) 
         })
         .catch(error => {
             console.error("Erro:", error);
-            alert("Ocorreu um erro. Veja o console para detalhes.");
         });
 });

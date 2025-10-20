@@ -1,26 +1,29 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Clima</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="../index.html">Voltar</a>
     <form id="buscarCidade">
-        <input type="text" id="cidade" placeholder="Digite a cidade">
-        <input type="submit" value="Buscar">
+      <input type="text" id="cidade" placeholder="Digite a cidade" />
+      <input type="submit" value="Buscar" />
     </form>
 
     <div class="resultadoBusca">
-        <span id="lat"></span><br>
-        <span id="lon"></span><br>
-        <span id="temp"></span><br>
-        <span id="descricao"></span>
+      <span id="lat"></span><br />
+      <span id="lon"></span><br />
+      <span id="temp"></span><br />
+      <span id="descricao"></span>
     </div>
 
     <script src="clima.js"></script>
-</body>
+  </body>
 </html>
